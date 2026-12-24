@@ -1,0 +1,15 @@
+contractor_id,full_name,agency,contractor_role,sponsor_employee_id,work_email,access_start,access_end
+CTR-01,Vishal Nadaf,Sahaj Callcare Services (fictional),Contractor - Call centre agent,GCL-0154,ext.vishal.nadaf@ghatpath.example,2024-04-01,2027-03-31
+CTR-02,Tejas Joshi,Sahaj Callcare Services (fictional),Contractor - Call centre agent,GCL-0154,ext.tejas.joshi@ghatpath.example,2026-04-01,2027-03-31
+CTR-03,Ankita Pujari,Sahaj Callcare Services (fictional),Contractor - Call centre agent,GCL-0154,ext.ankita.pujari@ghatpath.example,2025-01-01,2027-03-31
+CTR-04,Seema Pujari,Sahaj Callcare Services (fictional),Contractor - Call centre agent,GCL-0154,ext.seema.pujari@ghatpath.example,2025-01-01,2026-10-31
+CTR-05,Sujata Hiremath,Sahaj Callcare Services (fictional),Contractor - Call centre agent,GCL-0154,ext.sujata.hiremath@ghatpath.example,2024-01-01,2027-03-31
+CTR-06,Rekha Kamble,Sahaj Callcare Services (fictional),Contractor - Call centre agent,GCL-0154,ext.rekha.kamble@ghatpath.example,2025-04-01,2027-03-31
+CTR-07,Smita Hegde,Sahaj Callcare Services (fictional),Contractor - Call centre agent,GCL-0154,ext.smita.hegde@ghatpath.example,2024-01-01,2026-11-30
+CTR-08,Nandini Kamble,Sahaj Callcare Services (fictional),Contractor - Call centre agent,GCL-0154,ext.nandini.kamble@ghatpath.example,2026-04-01,2027-03-31
+CTR-09,Anita Kamat,Sahaj Callcare Services (fictional),Contractor - Call centre agent,GCL-0154,ext.anita.kamat@ghatpath.example,2025-01-01,2026-09-30
+CTR-10,Omkar Desai,Sahaj Callcare Services (fictional),Contractor - Call centre agent,GCL-0154,ext.omkar.desai@ghatpath.example,2024-07-01,2027-03-31
+CTR-11,Sangeeta Kamble,Kalpak Infotech (fictional),Contractor - IT vendor engineer,GCL-0188,ext.sangeeta.kamble@ghatpath.example,2024-01-01,2027-03-31
+CTR-12,Kailas Sawant,Kalpak Infotech (fictional),Contractor - IT vendor engineer,GCL-0188,ext.kailas.sawant@ghatpath.example,2026-07-01,2026-11-15
+CTR-13,Vikas Bhosale,Kalpak Infotech (fictional),Contractor - IT vendor engineer,GCL-0188,ext.vikas.bhosale@ghatpath.example,2024-07-01,2027-03-31
+CTR-14,Aarti Pawar,Kalpak Infotech (fictional),Contractor - IT vendor engineer,GCL-0133,ext.aarti.pawar@ghatpath.example,2025-04-01,2027-03-31

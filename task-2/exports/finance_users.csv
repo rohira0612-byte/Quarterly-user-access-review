@@ -1,0 +1,17 @@
+user_code,name,type,roles,active,last_login
+ACCTSHARED,Accounts shared login,shared,ap_clerk|gl_viewer,Y,2026-11-12 09:57:01 UTC
+FINBANKUPLOAD,Bank file upload,system,payment_creator,Y,2026-11-29 07:30:00 UTC
+GCL0013,G. Naik,named,payment_approver|vendor_master|gl_viewer|payroll_viewer,Y,2026-11-23 05:46:55 UTC
+GCL0040,S. Dessai,named,ap_clerk|payment_creator,Y,2026-11-08 03:02:59 UTC
+GCL0053,A. Bhosale,named,ap_clerk|payment_creator,Y,2026-11-18 13:34:16 UTC
+GCL0076,A. Lokhande,named,gl_viewer,Y,2026-11-15 07:50:41 UTC
+GCL0084,A. Shirke,named,ap_clerk|payment_creator|gl_viewer|admin,Y,2026-11-08 03:56:35 UTC
+GCL0088,M. Lokhande,named,ap_clerk|payment_creator,Y,2026-11-28 03:08:11 UTC
+GCL0093,R. Kamat,named,ap_clerk|payment_creator|payment_approver|gl_viewer,Y,2026-11-22 10:48:22 UTC
+GCL0102,G. Shirke,named,ap_clerk|payment_creator|gl_viewer,Y,2026-06-30 06:15:44 UTC
+GCL0175,S. Kumbhar,named,payroll_viewer,Y,2026-11-25 11:52:21 UTC
+GCL0182,H. Shaikh,named,ap_clerk|payment_creator|gl_viewer,Y,2026-10-15 09:31:02 UTC
+GCL0190,J. Powar,named,payroll_viewer,N,2026-06-08 11:05:19 UTC
+GCL0200,S. Kamat,named,payroll_viewer,Y,2026-11-15 02:36:33 UTC
+GCL0204,A. Jadhav,named,ap_clerk|payment_creator|gl_viewer,N,2026-05-29 09:05:08 UTC
+GCL0999,R. Temp,named,ap_clerk,Y,2026-11-12 06:40:11 UTC
